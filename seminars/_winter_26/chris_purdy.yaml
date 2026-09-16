@@ -1,0 +1,18 @@
+---
+topic: Programming Languages
+type: Cake
+title: Typing Infinitary Lambda Terms
+speaker: Chris Purdy
+institution: Royal Holloway, University of London
+# webpage: 
+date: 2026-09-24 15:00
+venue: Bedford 0-07
+link:
+recording:
+bio: >
+  Chris is a fourth-year doctoral student studying programming languages, logic and type theory. He is currently focused on developing a cyclic natural deduction system for higher-order logic (extended with inductive definitions).
+abstract: >
+  The infinitary lambda calculus (Kennaway et al.) is an extension of the finitary lambda calculus of Church, where terms are allowed to be non-wellfounded (infinite). As with the finite lambda calculus, it is interesting to equip terms with a notion of type. In particular this allow you to define subsets of the terms that have computational meaning, i.e. ones that have a normal form with respect to reduction.
+  In this work, we develop a Curry-style type system (with an additional global trace condition) for infinite lambda terms ("coterms"), extended with natural numbers and a "case" construct. We provide a semantic interpretation of coterms as partial functionals of finite type, showing that well-typed coterms are interpreted as total functionals. As a corollary, closed coterms of natural number type must reduce to a numeral in finitely many reduction steps. A rewriting-theoretic approach to normalisation in a very similar system was recently studied by Berardi et al.
+  When we restrict our view to regular infinite terms, typing derivations can be finitely presented and hence the system becomes cyclic. Under a Curry-Howard interpretation, this restricted system is a cyclic version of Gödel's system T, but in a natural deduction style. A similar system in sequent calculus style was developed by Das - we provide translations between the two systems, showing equivalence of certain fragments.
+---
