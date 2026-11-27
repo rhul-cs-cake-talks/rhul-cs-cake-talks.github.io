@@ -1,0 +1,17 @@
+---
+topic: Machine Learning
+type: Cake
+title: Finding Hidden Gravitational-Wave Signals Using Machine Learning and Conformal Prediction
+speaker: Ann Malz
+institution: Royal Holloway, University of London
+# webpage: 
+date: 2026-12-02 16:00
+venue: Bedford 0-07
+link:
+recording:
+bio: >
+  Ann is a final-year PhD student working jointly in physics and computer science. Her research uses machine learning and conformal prediction to make gravitational-wave results more trustworthy, from detecting signals to inferring their source properties.
+abstract: >
+  Gravitational waves, ripples in spacetime from colliding black holes or neutron stars, are found in noisy data by several independent search algorithms that often disagree. We combine their outputs using machine learning and conformal prediction, a distribution-free calibration method, to give each event one confidence score with statistical guarantees. We show the results hold across different classifiers and training data, and use SHAP to check what the models learn. 
+  Applied to the latest gravitational-wave catalogue, the method highlights overlooked candidates, including a possible neutron star collision, one of the most massive black hole mergers seen to date, and possibly the most distant source ever detected.
+---
