@@ -1,0 +1,18 @@
+---
+topic: Program Analysis
+type: Cake
+title: Detecting Unsoundness in Rust Crates at the Ecosystem Scale
+speaker: Oliver Pearce
+institution: Royal Holloway, University of London
+# webpage: 
+date: 2027-02-10 15:00
+venue: Bedford 0-07
+link:
+recording:
+bio: >
+  Oliver is a CDT/PhD student working on static and dynamic program analysis, specifically the verification of concurrent Rust code.
+abstract: >
+  While Rust prevents memory and thread safety violations in safe code, these guarantees do not extend to unsafe code which bypasses the language's strict ownership and borrowing rules. 
+  Developers are therefore encouraged to encapsulate unsafe code behind safe abstractions that prevent safe clients from triggering undefined behaviour. However, implementing safe abstractions correctly is non-trivial, and subtle bugs can arise when third-party crate developers attempt to adapt an existing safe abstraction. Automated bug detection tools can help, however existing tools either report false positives, only analyse behaviours exercised by a given entry point, or need crate-specific input which hinders their use at the scale of the Rust ecosystem.
+  Distrait is a framework for automatically detecting undefined behaviour in Rust crates at the ecosystem scale. The framework is based on the insight that hand-written implementations of widely used traits such as Send, Sync and Drop act as developer-supplied assertions about a type’s behaviour, and that their misuse follows a small number of recurring bug patterns, typically arising from interior mutability and raw pointers. Distrait discovers types whose trait implementations match these patterns and synthesises targeted safe client tests that attempt to violate them. It then checks each test with an off-the-shelf verification oracle (Miri, RustMC or Valgrind). Distrait produces no false positives and its reports are accompanied by an executable test and a concrete failing execution. Distrait has been evaluated on the top 20,000 most popular crates.io crates, resulting in the identification of 49 bugs in 28 crates. 45 of these bugs were previously unknown to their maintainers, including bugs in highly popular crates.
+---

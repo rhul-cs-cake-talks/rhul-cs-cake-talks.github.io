@@ -12,17 +12,20 @@ exclude:
   - misc
 
 collections:
-  winter_26:
+  spring_27:
     order: 1
+    name: "Spring 2027"
+  winter_26:
+    order: 2
     name: "Winter 2026"
   summer_26:
-    order: 2
+    order: 3
     name: "Summer 2026"
   spring_26:
-    order: 3
+    order: 4
     name: "Spring 2026"
   winter_25:
-    order: 4
+    order: 5
     name: "Winter 2025"
 
 collections_dir: seminars
